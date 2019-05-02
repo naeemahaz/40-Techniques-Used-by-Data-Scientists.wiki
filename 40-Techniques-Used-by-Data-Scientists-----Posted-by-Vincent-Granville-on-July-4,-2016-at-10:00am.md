@@ -27,7 +27,6 @@ Also, to discover in which contexts and applications the 40 techniques below are
 
 [Pattern Recognition](https://www.datasciencecentral.com/page/search?q=Pattern+Recognition) 
 
-Clustering - (aka Unsupervised Learning)
 [Clustering - (aka Unsupervised Learning)](https://www.datasciencecentral.com/page/search?q=Clustering)
 
 [Supervised Learning ](https://www.datasciencecentral.com/page/search?q=Supervised+Learning)
@@ -35,16 +34,26 @@ Clustering - (aka Unsupervised Learning)
 [Time Series](https://www.datasciencecentral.com/page/search?q=Time+series) 
 
 
-Decision Trees 
-Random Numbers 
-Monte-Carlo Simulation 
-Bayesian Statistics 
-Naive Bayes 
-Principal Component Analysis - (PCA)
-Ensembles 
-Neural Networks 
-Support Vector Machine - (SVM)
-Nearest Neighbors - (k-NN)
+[Decision Trees](https://www.datasciencecentral.com/page/search?q=Decision+Trees)
+
+[Random Numbers](https://www.datasciencecentral.com/page/search?q=Random+Numbers) 
+
+[Monte-Carlo Simulation](https://www.datasciencecentral.com/page/search?q=Monte+Carlo+Simulation) 
+
+[Bayesian Statistics ](https://www.datasciencecentral.com/page/search?q=Bayesian+Statistics)
+
+[Naive Bayes](https://www.datasciencecentral.com/page/search?q=Naive+Bayes) 
+
+[Principal Component Analysis - (PCA)](https://www.datasciencecentral.com/page/search?q=pcs)
+
+[Ensembles](https://www.datasciencecentral.com/page/search?q=Ensembles) 
+
+[Neural Networks](https://www.datasciencecentral.com/page/search?q=Neural+Networks) 
+
+[Support Vector Machine - (SVM)](https://www.datasciencecentral.com/page/search?q=svm)
+
+[Nearest Neighbors - (k-NN)](https://www.datasciencecentral.com/page/search?q=Nearest+Neighbors)
+
 Feature Selection - (aka Variable Reduction)
 Indexation / Cataloguing *
 (Geo-) Spatial Modeling 
