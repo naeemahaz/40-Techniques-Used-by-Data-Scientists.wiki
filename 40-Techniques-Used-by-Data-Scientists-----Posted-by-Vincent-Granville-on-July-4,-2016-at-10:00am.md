@@ -9,3 +9,57 @@ Also, to discover in which contexts and applications the 40 techniques below are
 [21 data science systems used by Amazon to operate its business](https://www.datasciencecentral.com/profiles/blogs/20-data-science-systems-used-by-amazon-to-operate-its-business)
 
 [24 Uses of Statistical Modeling](https://www.datasciencecentral.com/profiles/blogs/top-20-uses-of-statistical-modeling)
+
+
+**The 40 data science techniques**
+
+[Linear Regression](https://www.datasciencecentral.com/page/search?q=Linear+Regression) 
+
+[Logistic Regression](https://www.datasciencecentral.com/page/search?q=Logistic+regression) 
+
+[Jackknife Regression *](https://www.datasciencecentral.com/page/search?q=Jackknife+Regression)
+
+[Density Estimation ](https://www.datasciencecentral.com/page/search?q=Density+Estimation)
+
+[Confidence Interval ](https://www.datasciencecentral.com/page/search?q=Confidence+Interval)
+
+Test of Hypotheses 
+Pattern Recognition 
+Clustering - (aka Unsupervised Learning)
+Supervised Learning 
+Time Series 
+Decision Trees 
+Random Numbers 
+Monte-Carlo Simulation 
+Bayesian Statistics 
+Naive Bayes 
+Principal Component Analysis - (PCA)
+Ensembles 
+Neural Networks 
+Support Vector Machine - (SVM)
+Nearest Neighbors - (k-NN)
+Feature Selection - (aka Variable Reduction)
+Indexation / Cataloguing *
+(Geo-) Spatial Modeling 
+Recommendation Engine *
+Search Engine *
+Attribution Modeling *
+Collaborative Filtering *
+Rule System 
+Linkage Analysis 
+Association Rules 
+Scoring Engine 
+Segmentation 
+Predictive Modeling 
+Graphs 
+Deep Learning 
+Game Theory 
+Imputation 
+Survival Analysis 
+Arbitrage 
+Lift Modeling 
+Yield Optimization
+Cross-Validation
+Model Fitting
+Relevancy Algorithm *
+Experimental Design
