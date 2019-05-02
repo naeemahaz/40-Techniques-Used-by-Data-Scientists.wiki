@@ -13,93 +13,93 @@ Also, to discover in which contexts and applications the 40 techniques below are
 
 ### **The 40 data science techniques**
 
-[Linear Regression](https://www.datasciencecentral.com/page/search?q=Linear+Regression) 
+* [Linear Regression](https://www.datasciencecentral.com/page/search?q=Linear+Regression) 
 
-[Logistic Regression](https://www.datasciencecentral.com/page/search?q=Logistic+regression) 
+* [Logistic Regression](https://www.datasciencecentral.com/page/search?q=Logistic+regression) 
 
-[Jackknife Regression *](https://www.datasciencecentral.com/page/search?q=Jackknife+Regression)
+* [Jackknife Regression *](https://www.datasciencecentral.com/page/search?q=Jackknife+Regression)
 
-[Density Estimation ](https://www.datasciencecentral.com/page/search?q=Density+Estimation)
+* [Density Estimation ](https://www.datasciencecentral.com/page/search?q=Density+Estimation)
 
-[Confidence Interval ](https://www.datasciencecentral.com/page/search?q=Confidence+Interval)
+* [Confidence Interval ](https://www.datasciencecentral.com/page/search?q=Confidence+Interval)
 
-[Test of Hypotheses ](https://www.datasciencecentral.com/page/search?q=Test+of+Hypotheses)
+* [Test of Hypotheses ](https://www.datasciencecentral.com/page/search?q=Test+of+Hypotheses)
 
-[Pattern Recognition](https://www.datasciencecentral.com/page/search?q=Pattern+Recognition) 
+* [Pattern Recognition](https://www.datasciencecentral.com/page/search?q=Pattern+Recognition) 
 
-[Clustering - (aka Unsupervised Learning)](https://www.datasciencecentral.com/page/search?q=Clustering)
+* [Clustering - (aka Unsupervised Learning)](https://www.datasciencecentral.com/page/search?q=Clustering)
 
-[Supervised Learning ](https://www.datasciencecentral.com/page/search?q=Supervised+Learning)
+* [Supervised Learning ](https://www.datasciencecentral.com/page/search?q=Supervised+Learning)
 
-[Time Series](https://www.datasciencecentral.com/page/search?q=Time+series) 
+* [Time Series](https://www.datasciencecentral.com/page/search?q=Time+series) 
 
 
-[Decision Trees](https://www.datasciencecentral.com/page/search?q=Decision+Trees)
+* [Decision Trees](https://www.datasciencecentral.com/page/search?q=Decision+Trees)
 
-[Random Numbers](https://www.datasciencecentral.com/page/search?q=Random+Numbers) 
+* [Random Numbers](https://www.datasciencecentral.com/page/search?q=Random+Numbers) 
 
-[Monte-Carlo Simulation](https://www.datasciencecentral.com/page/search?q=Monte+Carlo+Simulation) 
+* [Monte-Carlo Simulation](https://www.datasciencecentral.com/page/search?q=Monte+Carlo+Simulation) 
 
-[Bayesian Statistics ](https://www.datasciencecentral.com/page/search?q=Bayesian+Statistics)
+* [Bayesian Statistics ](https://www.datasciencecentral.com/page/search?q=Bayesian+Statistics)
 
-[Naive Bayes](https://www.datasciencecentral.com/page/search?q=Naive+Bayes) 
+* [Naive Bayes](https://www.datasciencecentral.com/page/search?q=Naive+Bayes) 
 
-[Principal Component Analysis - (PCA)](https://www.datasciencecentral.com/page/search?q=pcs)
+* [Principal Component Analysis - (PCA)](https://www.datasciencecentral.com/page/search?q=pcs)
 
-[Ensembles](https://www.datasciencecentral.com/page/search?q=Ensembles) 
+* [Ensembles](https://www.datasciencecentral.com/page/search?q=Ensembles) 
 
-[Neural Networks](https://www.datasciencecentral.com/page/search?q=Neural+Networks) 
+* [Neural Networks](https://www.datasciencecentral.com/page/search?q=Neural+Networks) 
 
-[Support Vector Machine - (SVM)](https://www.datasciencecentral.com/page/search?q=svm)
+* [Support Vector Machine - (SVM)](https://www.datasciencecentral.com/page/search?q=svm)
 
-[Nearest Neighbors - (k-NN)](https://www.datasciencecentral.com/page/search?q=Nearest+Neighbors)
+* [Nearest Neighbors - (k-NN)](https://www.datasciencecentral.com/page/search?q=Nearest+Neighbors)
 
-[Feature Selection - (aka Variable Reduction)](https://www.datasciencecentral.com/page/search?q=Feature+Selection)
+* [Feature Selection - (aka Variable Reduction)](https://www.datasciencecentral.com/page/search?q=Feature+Selection)
 
-[Indexation / Cataloguing *](https://www.datasciencecentral.com/page/search?q=Indexation)
+* [Indexation / Cataloguing *](https://www.datasciencecentral.com/page/search?q=Indexation)
 
-[(Geo-) Spatial Modeling ](https://www.datasciencecentral.com/page/search?q=Spatial+Modeling)
+* [(Geo-) Spatial Modeling ](https://www.datasciencecentral.com/page/search?q=Spatial+Modeling)
 
-[Recommendation Engine *](https://www.datasciencecentral.com/page/search?q=Recommendation+Engine)
+* [Recommendation Engine *](https://www.datasciencecentral.com/page/search?q=Recommendation+Engine)
 
-[Search Engine *](https://www.datasciencecentral.com/page/search?q=Search+Engine)
+* [Search Engine *](https://www.datasciencecentral.com/page/search?q=Search+Engine)
 
-[Attribution Modeling *](https://www.datasciencecentral.com/page/search?q=Attribution+Modeling)
+* [Attribution Modeling *](https://www.datasciencecentral.com/page/search?q=Attribution+Modeling)
 
-[Collaborative Filtering *](https://www.datasciencecentral.com/page/search?q=Collaborative+Filtering)
+* [Collaborative Filtering *](https://www.datasciencecentral.com/page/search?q=Collaborative+Filtering)
 
-[Rule System ](https://www.datasciencecentral.com/page/search?q=Rule+System)
+* [Rule System ](https://www.datasciencecentral.com/page/search?q=Rule+System)
 
-[Linkage Analysis ](https://www.datasciencecentral.com/page/search?q=Linkage+Analysis)
+* [Linkage Analysis ](https://www.datasciencecentral.com/page/search?q=Linkage+Analysis)
 
-[Association Rules ](https://www.datasciencecentral.com/page/search?q=Association+Rules)
+* [Association Rules ](https://www.datasciencecentral.com/page/search?q=Association+Rules)
 
-[Scoring Engine ](https://www.datasciencecentral.com/page/search?q=scoring)
+* [Scoring Engine ](https://www.datasciencecentral.com/page/search?q=scoring)
 
-[Segmentation ](https://www.datasciencecentral.com/page/search?q=Segmentation)
+* [Segmentation ](https://www.datasciencecentral.com/page/search?q=Segmentation)
 
-[Predictive Modeling ](https://www.datasciencecentral.com/page/search?q=Predictive+Modeling)
+* [Predictive Modeling ](https://www.datasciencecentral.com/page/search?q=Predictive+Modeling)
 
-[Graphs ](https://www.datasciencecentral.com/page/search?q=graph)
+* [Graphs ](https://www.datasciencecentral.com/page/search?q=graph)
 
-[Deep Learning ](https://www.datasciencecentral.com/page/search?q=Deep+Learning)
+* [Deep Learning ](https://www.datasciencecentral.com/page/search?q=Deep+Learning)
 
-[Game Theory ](https://www.datasciencecentral.com/page/search?q=Game+Theory)
+* [Game Theory ](https://www.datasciencecentral.com/page/search?q=Game+Theory)
 
-[Imputation ](https://www.datasciencecentral.com/page/search?q=imputation)
+* [Imputation ](https://www.datasciencecentral.com/page/search?q=imputation)
 
-[Survival Analysis ](https://www.datasciencecentral.com/page/search?q=Survival+Analysis)
+* [Survival Analysis ](https://www.datasciencecentral.com/page/search?q=Survival+Analysis)
 
-[Arbitrage](https://www.datasciencecentral.com/page/search?q=arbitrage) 
+* [Arbitrage](https://www.datasciencecentral.com/page/search?q=arbitrage) 
 
-[Lift Modeling ](https://www.datasciencecentral.com/page/search?q=Lift+Modeling)
+* [Lift Modeling ](https://www.datasciencecentral.com/page/search?q=Lift+Modeling)
 
-[Yield Optimization](https://www.datasciencecentral.com/page/search?q=yield+optimization)
+* [Yield Optimization](https://www.datasciencecentral.com/page/search?q=yield+optimization)
 
-[Cross-Validation](https://www.datasciencecentral.com/page/search?q=cross+validation)
+* [Cross-Validation](https://www.datasciencecentral.com/page/search?q=cross+validation)
 
-[Model Fitting](https://www.datasciencecentral.com/page/search?q=model+fitting)
+* [Model Fitting](https://www.datasciencecentral.com/page/search?q=model+fitting)
 
-[Relevancy Algorithm *](http://www.analyticbridge.com/profiles/blogs/online-advertising-a-solution-to-optimize-ad-relevancy)
+* [Relevancy Algorithm *](http://www.analyticbridge.com/profiles/blogs/online-advertising-a-solution-to-optimize-ad-relevancy)
 
-[Experimental Design](https://www.datasciencecentral.com/page/search?q=experimental+design)
+* [Experimental Design](https://www.datasciencecentral.com/page/search?q=experimental+design)
