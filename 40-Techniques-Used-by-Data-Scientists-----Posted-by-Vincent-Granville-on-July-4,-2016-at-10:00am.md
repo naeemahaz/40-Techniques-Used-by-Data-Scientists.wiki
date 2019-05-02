@@ -11,7 +11,7 @@ Also, to discover in which contexts and applications the 40 techniques below are
 [24 Uses of Statistical Modeling](https://www.datasciencecentral.com/profiles/blogs/top-20-uses-of-statistical-modeling)
 
 
-**The 40 data science techniques**
+### **The 40 data science techniques**
 
 [Linear Regression](https://www.datasciencecentral.com/page/search?q=Linear+Regression) 
 
@@ -23,11 +23,18 @@ Also, to discover in which contexts and applications the 40 techniques below are
 
 [Confidence Interval ](https://www.datasciencecentral.com/page/search?q=Confidence+Interval)
 
-Test of Hypotheses 
-Pattern Recognition 
+[Test of Hypotheses ](https://www.datasciencecentral.com/page/search?q=Test+of+Hypotheses)
+
+[Pattern Recognition](https://www.datasciencecentral.com/page/search?q=Pattern+Recognition) 
+
 Clustering - (aka Unsupervised Learning)
-Supervised Learning 
-Time Series 
+[Clustering - (aka Unsupervised Learning)](https://www.datasciencecentral.com/page/search?q=Clustering)
+
+[Supervised Learning ](https://www.datasciencecentral.com/page/search?q=Supervised+Learning)
+
+[Time Series](https://www.datasciencecentral.com/page/search?q=Time+series) 
+
+
 Decision Trees 
 Random Numbers 
 Monte-Carlo Simulation 
