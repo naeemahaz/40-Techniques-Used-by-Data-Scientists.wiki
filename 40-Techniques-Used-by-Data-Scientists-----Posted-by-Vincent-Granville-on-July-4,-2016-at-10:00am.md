@@ -54,28 +54,52 @@ Also, to discover in which contexts and applications the 40 techniques below are
 
 [Nearest Neighbors - (k-NN)](https://www.datasciencecentral.com/page/search?q=Nearest+Neighbors)
 
-Feature Selection - (aka Variable Reduction)
-Indexation / Cataloguing *
-(Geo-) Spatial Modeling 
-Recommendation Engine *
-Search Engine *
-Attribution Modeling *
-Collaborative Filtering *
-Rule System 
-Linkage Analysis 
-Association Rules 
-Scoring Engine 
-Segmentation 
-Predictive Modeling 
-Graphs 
-Deep Learning 
-Game Theory 
-Imputation 
-Survival Analysis 
-Arbitrage 
-Lift Modeling 
-Yield Optimization
-Cross-Validation
-Model Fitting
-Relevancy Algorithm *
-Experimental Design
+[Feature Selection - (aka Variable Reduction)](https://www.datasciencecentral.com/page/search?q=Feature+Selection)
+
+[Indexation / Cataloguing *](https://www.datasciencecentral.com/page/search?q=Indexation)
+
+[(Geo-) Spatial Modeling ](https://www.datasciencecentral.com/page/search?q=Spatial+Modeling)
+
+[Recommendation Engine *](https://www.datasciencecentral.com/page/search?q=Recommendation+Engine)
+
+[Search Engine *](https://www.datasciencecentral.com/page/search?q=Search+Engine)
+
+[Attribution Modeling *](https://www.datasciencecentral.com/page/search?q=Attribution+Modeling)
+
+[Collaborative Filtering *](https://www.datasciencecentral.com/page/search?q=Collaborative+Filtering)
+
+[Rule System ](https://www.datasciencecentral.com/page/search?q=Rule+System)
+
+[Linkage Analysis ](https://www.datasciencecentral.com/page/search?q=Linkage+Analysis)
+
+[Association Rules ](https://www.datasciencecentral.com/page/search?q=Association+Rules)
+
+[Scoring Engine ](https://www.datasciencecentral.com/page/search?q=scoring)
+
+[Segmentation ](https://www.datasciencecentral.com/page/search?q=Segmentation)
+
+[Predictive Modeling ](https://www.datasciencecentral.com/page/search?q=Predictive+Modeling)
+
+[Graphs ](https://www.datasciencecentral.com/page/search?q=graph)
+
+[Deep Learning ](https://www.datasciencecentral.com/page/search?q=Deep+Learning)
+
+[Game Theory ](https://www.datasciencecentral.com/page/search?q=Game+Theory)
+
+[Imputation ](https://www.datasciencecentral.com/page/search?q=imputation)
+
+[Survival Analysis ](https://www.datasciencecentral.com/page/search?q=Survival+Analysis)
+
+[Arbitrage](https://www.datasciencecentral.com/page/search?q=arbitrage) 
+
+[Lift Modeling ](https://www.datasciencecentral.com/page/search?q=Lift+Modeling)
+
+[Yield Optimization](https://www.datasciencecentral.com/page/search?q=yield+optimization)
+
+[Cross-Validation](https://www.datasciencecentral.com/page/search?q=cross+validation)
+
+[Model Fitting](https://www.datasciencecentral.com/page/search?q=model+fitting)
+
+[Relevancy Algorithm *](http://www.analyticbridge.com/profiles/blogs/online-advertising-a-solution-to-optimize-ad-relevancy)
+
+[Experimental Design](https://www.datasciencecentral.com/page/search?q=experimental+design)
